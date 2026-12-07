@@ -45,28 +45,28 @@ Mobile & front-end developer, living in Indonesia. I mostly work with JavaScript
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 53 mins (76.69%)
+⏱ AI Coding Time: 7 hrs 49 mins (78.81%)
 
-✍️ 4,446 lines written by AI, 19 lines written by hand (99.57% AI-written)
+✍️ 4,134 lines written by AI, 15 lines written by hand (99.64% AI-written)
 
-🔤 11,145,600 Input Tokens, 1,070,187 Output Tokens
+🔤 7,246,201 Input Tokens, 743,705 Output Tokens
 
-💵 $107.04 Estimated AI Cost This Week
+💵 $68.28 Estimated AI Cost This Week
 
-🧠 23 AI Sessions, 329 AI Prompts
+🧠 20 AI Sessions, 228 AI Prompts
 
-Opus                     2,810 lines         ███████████████░░░░░░░░░░   58.52 % 
-Sonnet                   1,992 lines         ██████████░░░░░░░░░░░░░░░   41.48 % 
+Opus                     2,498 lines         ██████████████░░░░░░░░░░░   55.63 % 
+Sonnet                   1,992 lines         ███████████░░░░░░░░░░░░░░   44.37 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.57% of written lines came from AI
-📚 Verbose Prompter — average 3,499 characters per prompt
-🔁 Iterative Prompter — average 14 prompts per session
-🚀 High AI Trust — 3.63% of changed lines were hand-edited
+🤖 AI-Driven — 99.64% of written lines came from AI
+📚 Verbose Prompter — average 3,512 characters per prompt
+🔁 Iterative Prompter — average 11 prompts per session
+🚀 High AI Trust — 3.73% of changed lines were hand-edited
 ```
 
 
- Last Updated on 06/12/2026 00:21:49 UTC
+ Last Updated on 07/12/2026 00:26:58 UTC
 <!--END_SECTION:waka-->
 
 <hr>
