@@ -40,33 +40,33 @@ Mobile & front-end developer, living in Indonesia. I mostly work with JavaScript
 <hr>
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-544%20hrs%2058%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-548%20hrs%2021%20mins-blue?style=flat)
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 9 hrs 57 mins (81.6%)
+⏱ AI Coding Time: 11 hrs 18 mins (74.03%)
 
-✍️ 4,644 lines written by AI, 15 lines written by hand (99.68% AI-written)
+✍️ 3,903 lines written by AI, 170 lines written by hand (95.83% AI-written)
 
-🔤 7,573,521 Input Tokens, 817,352 Output Tokens
+🔤 7,187,953 Input Tokens, 783,841 Output Tokens
 
-💵 $79.12 Estimated AI Cost This Week
+💵 $82.81 Estimated AI Cost This Week
 
-🧠 22 AI Sessions, 255 AI Prompts
+🧠 23 AI Sessions, 220 AI Prompts
 
-Opus                     3,040 lines         ███████████████░░░░░░░░░░   60.41 % 
-Sonnet                   1,992 lines         ██████████░░░░░░░░░░░░░░░   39.59 % 
+Opus                     4,307 lines         █████████████████████████   100.00 % 
+Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.68% of written lines came from AI
-📚 Verbose Prompter — average 3,343 characters per prompt
-🔁 Iterative Prompter — average 12 prompts per session
-🚀 High AI Trust — 3.34% of changed lines were hand-edited
+🤖 AI-Driven — 95.83% of written lines came from AI
+📚 Verbose Prompter — average 4,160 characters per prompt
+🔁 Iterative Prompter — average 10 prompts per session
+🚀 High AI Trust — 8.19% of changed lines were hand-edited
 ```
 
 
- Last Updated on 08/12/2026 06:10:00 UTC
+ Last Updated on 09/12/2026 03:50:11 UTC
 <!--END_SECTION:waka-->
 
 <hr>
