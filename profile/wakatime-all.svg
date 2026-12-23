@@ -129,7 +129,7 @@
             data-testid="lang-progress"
             x="0"
             y="0"
-            width="277.0005"
+            width="276.954"
             height="8"
             fill="#00B4AB"
           />
@@ -137,7 +137,7 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="277.0005"
+            x="276.954"
             y="0"
             width="52.2195"
             height="8"
@@ -147,9 +147,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="329.21999999999997"
+            x="329.1735"
             y="0"
-            width="42.687"
+            width="42.73349999999999"
             height="8"
             fill="#3178c6"
           />
@@ -795,21 +795,21 @@
     <g transform="translate(230, 25)">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript - 972 hrs 46 mins
+        JavaScript - 972 hrs 55 mins
       </text>
     </g>
   
     <g transform="translate(25, 50)">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript - 795 hrs 16 mins
+        TypeScript - 796 hrs 28 mins
       </text>
     </g>
   
     <g transform="translate(230, 50)">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Other - 336 hrs 55 mins
+        Other - 337 hrs 13 mins
       </text>
     </g>
   
@@ -956,7 +956,7 @@
     <g transform="translate(25, 325)">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Git - 7 hrs 5 mins
+        Git - 7 hrs 7 mins
       </text>
     </g>
   
@@ -998,7 +998,7 @@
     <g transform="translate(25, 400)">
       <circle cx="5" cy="6" r="5" fill="#005C9C" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        HTTP - 3 hrs 32 mins
+        HTTP - 3 hrs 35 mins
       </text>
     </g>
   
